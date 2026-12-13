@@ -1,0 +1,15 @@
+{
+  "fixture_notice": "Illustrative clear hiring-request fixture for testing/demo only. Not live market data.",
+  "request": {
+    "job_title": "Python Developer",
+    "location": "Bangalore",
+    "seniority": "Senior",
+    "work_mode": "Hybrid",
+    "currency": "INR",
+    "additional_requirements": "FastAPI, PostgreSQL, and distributed backend APIs."
+  },
+  "expected_workflow": {
+    "clarification_needed": false,
+    "reaches_search_plan_directly": true
+  }
+}

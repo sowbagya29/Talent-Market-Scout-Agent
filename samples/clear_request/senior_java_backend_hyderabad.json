@@ -1,0 +1,15 @@
+{
+  "fixture_notice": "Illustrative clear hiring-request fixture for testing/demo only. Not live market data.",
+  "request": {
+    "job_title": "Senior Java Backend Developer",
+    "location": "Hyderabad",
+    "seniority": "Senior",
+    "work_mode": "On-site",
+    "currency": "INR",
+    "additional_requirements": "Spring Boot, Kafka, and microservices."
+  },
+  "expected_workflow": {
+    "clarification_needed": false,
+    "reaches_search_plan_directly": true
+  }
+}

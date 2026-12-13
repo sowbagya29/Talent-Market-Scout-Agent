@@ -1,0 +1,16 @@
+{
+  "fixture_notice": "Illustrative ambiguous hiring-request fixture for testing/demo only. Not live market data.",
+  "request": {
+    "job_title": "Data Professional",
+    "location": "Bangalore",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null
+  },
+  "expected_workflow": {
+    "clarification_needed": true,
+    "sample_resume_answers": {
+      "job_title": "Data Engineer"
+    }
+  }
+}

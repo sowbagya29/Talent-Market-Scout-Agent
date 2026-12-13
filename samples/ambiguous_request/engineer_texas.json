@@ -1,0 +1,17 @@
+{
+  "fixture_notice": "Illustrative ambiguous hiring-request fixture for testing/demo only. Not live market data.",
+  "request": {
+    "job_title": "Engineer",
+    "location": "Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null
+  },
+  "expected_workflow": {
+    "clarification_needed": true,
+    "sample_resume_answers": {
+      "job_title": "Python Backend Engineer",
+      "location": "Austin, TX"
+    }
+  }
+}
