@@ -1,0 +1,37 @@
+{
+  "original_request": {
+    "job_title": "Engineer",
+    "location": "Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "additional_requirements": null
+  },
+  "current_request": {
+    "job_title": "Engineer",
+    "location": "Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "additional_requirements": null
+  },
+  "round_number": 1,
+  "max_rounds": 2,
+  "reasoning": "Deterministic assessment: Job title 'Engineer' lacks a domain, discipline, or technology specialization. Location 'Texas' covers a broad state or country rather than a specific hiring hub.",
+  "questions": [
+    {
+      "question": "What specific discipline or primary technology stack applies to 'Engineer' (for example, Python Backend Developer or Mechanical Engineer)?",
+      "reason": "Broad titles match unrelated postings and distort market supply counts.",
+      "field_name": "job_title",
+      "answer_type": "text",
+      "options": null
+    },
+    {
+      "question": "Which target city or metro area within 'Texas' should be prioritized (or confirm if the role is Remote)?",
+      "reason": "City-level scoping is required for accurate local supply and salary data.",
+      "field_name": "location",
+      "answer_type": "text",
+      "options": null
+    }
+  ]
+}

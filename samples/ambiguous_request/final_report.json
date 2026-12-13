@@ -1,0 +1,589 @@
+{
+  "report_id": "sample-ambig-engineer-tx",
+  "created_at": "2026-12-13T17:54:19.484551Z",
+  "executive_summary": "Observed sample: 28 deduplicated job posting(s) were analyzed for 'Python Backend Engineer' across Austin, TX, Austin (overall confidence: high, core-field coverage: 100.0%). Salary disclosure stands at 100.0% (28 of 28 posting(s)). The highest-frequency observed skill is Python (10 posting(s), 35.7%).",
+  "research_scope": {
+    "primary_job_title": "Python Backend Engineer",
+    "alternative_job_titles": [
+      "Python Backend Developer",
+      "Python Server-Side Engineer"
+    ],
+    "locations": [
+      "Austin, TX",
+      "Austin"
+    ],
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "country": "us",
+    "search_keywords": [
+      "Python",
+      "Backend",
+      "Engineer"
+    ],
+    "search_rationale": "Target primary title 'Python Backend Engineer' across location scope Austin, TX, Austin. Include 2 adjacent title variant(s) to reduce false negatives.",
+    "search_status": "success",
+    "sample_size": 28
+  },
+  "job_market_demand": "Across 28 retrieved posting(s), the most frequent observed title is 'Senior Software Engineering Manager' (2 posting(s), 7.1%). Leading observed location: Austin, Travis County (16 posting(s), 57.1%). Leading named employer in this sample: Coinbase (3 posting(s)).",
+  "top_hiring_employers": [
+    {
+      "label": "Coinbase",
+      "count": 3,
+      "percentage": 10.7
+    },
+    {
+      "label": "Mia Labs",
+      "count": 2,
+      "percentage": 7.1
+    },
+    {
+      "label": "Aim4Hire",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "Aivanta Tech Inc",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "BigCommerce",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "Charles Schwab",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "Cirrus Logic",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "Conquest Consulting",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "Hello Patient",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "HP Inc.",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "Lockheed Martin",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "McAfee, Inc.",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "NextCode Group",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "Oracle",
+      "count": 1,
+      "percentage": 3.6
+    },
+    {
+      "label": "Rethink recruit",
+      "count": 1,
+      "percentage": 3.6
+    }
+  ],
+  "location_wise_demand": [
+    {
+      "label": "Austin, Travis County",
+      "count": 16,
+      "percentage": 57.1
+    },
+    {
+      "label": "Tarrytown, Travis County",
+      "count": 7,
+      "percentage": 25.0
+    },
+    {
+      "label": "Bee Cave, Travis County",
+      "count": 4,
+      "percentage": 14.3
+    },
+    {
+      "label": "Frisco, Collin County",
+      "count": 1,
+      "percentage": 3.6
+    }
+  ],
+  "salary_benchmarks": {
+    "total_postings": 28,
+    "postings_with_salary": 28,
+    "postings_without_salary": 0,
+    "salary_disclosure_rate_pct": 100.0,
+    "confirmed_salary_postings": 6,
+    "predicted_salary_postings": 22,
+    "unspecified_salary_flag_postings": 0,
+    "incomplete_range_postings": 0,
+    "currencies_detected": [
+      "UNSPECIFIED (US)"
+    ],
+    "by_currency": [
+      {
+        "currency": "UNSPECIFIED (US)",
+        "posting_count": 28,
+        "confirmed_count": 6,
+        "predicted_count": 22,
+        "unspecified_status_count": 0,
+        "confirmed_stats": {
+          "sample_size": 6,
+          "min_salary": 118788.0,
+          "max_salary": 300000.0,
+          "average_salary": 185911.67,
+          "median_salary": 178750.0,
+          "incomplete_range_count": 0,
+          "distribution_buckets": [
+            {
+              "range_label": "122,470 - 160,602",
+              "min_bound": 122470.0,
+              "max_bound": 160602.5,
+              "posting_count": 3
+            },
+            {
+              "range_label": "160,602 - 198,735",
+              "min_bound": 160602.5,
+              "max_bound": 198735.0,
+              "posting_count": 0
+            },
+            {
+              "range_label": "198,735 - 236,868",
+              "min_bound": 198735.0,
+              "max_bound": 236867.5,
+              "posting_count": 2
+            },
+            {
+              "range_label": "236,868 - 275,000",
+              "min_bound": 236867.5,
+              "max_bound": 275000.0,
+              "posting_count": 1
+            }
+          ]
+        },
+        "predicted_stats": {
+          "sample_size": 22,
+          "min_salary": 76695.23,
+          "max_salary": 238202.08,
+          "average_salary": 140287.76,
+          "median_salary": 134592.79,
+          "incomplete_range_count": 0,
+          "distribution_buckets": [
+            {
+              "range_label": "76,695 - 117,072",
+              "min_bound": 76695.23,
+              "max_bound": 117071.94,
+              "posting_count": 9
+            },
+            {
+              "range_label": "117,072 - 157,449",
+              "min_bound": 117071.94,
+              "max_bound": 157448.65,
+              "posting_count": 7
+            },
+            {
+              "range_label": "157,449 - 197,825",
+              "min_bound": 157448.65,
+              "max_bound": 197825.37,
+              "posting_count": 3
+            },
+            {
+              "range_label": "197,825 - 238,202",
+              "min_bound": 197825.37,
+              "max_bound": 238202.08,
+              "posting_count": 3
+            }
+          ]
+        },
+        "unspecified_status_stats": null,
+        "notes": [
+          "Separated 6 confirmed posting(s) from 22 predicted posting(s)."
+        ]
+      }
+    ],
+    "methodology": "Salaries are grouped strictly by currency and prediction status (confirmed vs predicted vs unspecified). Midpoints ((salary_min + salary_max) / 2) are used for average and median calculations; incomplete single-bound records use the available bound and are counted separately. Predicted salaries are never merged into confirmed benchmarks.",
+    "warnings": [
+      "Some postings include numeric salaries without an explicit API salary_currency tag; currency was not fabricated and is grouped under UNSPECIFIED."
+    ],
+    "confidence_indicator": "low"
+  },
+  "salary_disclosure_rate_pct": 100.0,
+  "in_demand_skills": [
+    {
+      "skill": "Python",
+      "category": "programming_languages",
+      "posting_count": 10,
+      "demand_pct": 35.7,
+      "rank": 1
+    },
+    {
+      "skill": "AWS",
+      "category": "cloud_platforms",
+      "posting_count": 3,
+      "demand_pct": 10.7,
+      "rank": 2
+    },
+    {
+      "skill": "Java",
+      "category": "programming_languages",
+      "posting_count": 3,
+      "demand_pct": 10.7,
+      "rank": 3
+    },
+    {
+      "skill": "Machine Learning",
+      "category": "ai_and_data",
+      "posting_count": 3,
+      "demand_pct": 10.7,
+      "rank": 4
+    },
+    {
+      "skill": "RAG",
+      "category": "ai_and_data",
+      "posting_count": 3,
+      "demand_pct": 10.7,
+      "rank": 5
+    },
+    {
+      "skill": "Generative AI / LLM",
+      "category": "ai_and_data",
+      "posting_count": 2,
+      "demand_pct": 7.1,
+      "rank": 6
+    },
+    {
+      "skill": "Microservices",
+      "category": "other_technical",
+      "posting_count": 2,
+      "demand_pct": 7.1,
+      "rank": 7
+    },
+    {
+      "skill": "REST API",
+      "category": "frameworks_and_libraries",
+      "posting_count": 2,
+      "demand_pct": 7.1,
+      "rank": 8
+    },
+    {
+      "skill": "Agile / Scrum",
+      "category": "other_technical",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 9
+    },
+    {
+      "skill": "Apache Kafka",
+      "category": "ai_and_data",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 10
+    },
+    {
+      "skill": "Apache Spark",
+      "category": "ai_and_data",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 11
+    },
+    {
+      "skill": "Distributed Systems",
+      "category": "other_technical",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 12
+    },
+    {
+      "skill": "FastAPI",
+      "category": "frameworks_and_libraries",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 13
+    },
+    {
+      "skill": "Golang",
+      "category": "programming_languages",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 14
+    },
+    {
+      "skill": "Google Cloud",
+      "category": "cloud_platforms",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 15
+    },
+    {
+      "skill": "Kubernetes",
+      "category": "devops_tools",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 16
+    },
+    {
+      "skill": "LangGraph",
+      "category": "frameworks_and_libraries",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 17
+    },
+    {
+      "skill": "Oracle",
+      "category": "databases",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 18
+    },
+    {
+      "skill": "React",
+      "category": "frameworks_and_libraries",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 19
+    },
+    {
+      "skill": "Scala",
+      "category": "programming_languages",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 20
+    },
+    {
+      "skill": "SQL",
+      "category": "programming_languages",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 21
+    },
+    {
+      "skill": "System Design",
+      "category": "other_technical",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 22
+    },
+    {
+      "skill": "TypeScript",
+      "category": "programming_languages",
+      "posting_count": 1,
+      "demand_pct": 3.6,
+      "rank": 23
+    }
+  ],
+  "seniority_and_work_mode_insights": "Observed seniority cues: Not specified: 8 (28.6%), Senior: 8 (28.6%), Lead / Manager: 6 (21.4%), Staff / Principal: 4 (14.3%). Observed work-mode cues: Not specified: 20 (71.4%), Hybrid: 4 (14.3%), On-site: 3 (10.7%), Remote: 1 (3.6%). Entries marked 'Not specified' indicate the posting text omitted explicit seniority or work-mode labels.",
+  "key_findings": [
+    "Sample reliability: 28 deduplicated posting(s) analyzed (confidence: high).",
+    "Salary disclosure rate: 100.0% (6 confirmed, 22 predicted).",
+    "Top technical skills observed: Python (35.7%), AWS (10.7%), Java (10.7%).",
+    "Named employers observed across 15 distinct company entries (0 posting(s) omitted company names)."
+  ],
+  "data_limitations": [
+    "Some postings include numeric salaries without an explicit API salary_currency tag; currency was not fabricated and is grouped under UNSPECIFIED.",
+    "Adzuna snippets represent a bounded snapshot of indexed postings and may omit full job descriptions or unpublished compensation bands."
+  ],
+  "research_methodology": "Workflow combined structured intake/clarification, bounded Adzuna Jobs API retrieval (3 query set(s)), deterministic deduplication, and reproducible salary/skill/demand analysis. Salaries are grouped strictly by currency and prediction status (confirmed vs predicted vs unspecified). Midpoints ((salary_min + salary_max) / 2) are used for average and median calculations; incomplete single-bound records use the available bound and are counted separately. Predicted salaries are never merged into confirmed benchmarks. Skills are extracted deterministically from job titles and descriptions using normalized alias patterns across seven technical categories. Each skill is counted at most once per posting so repeated mentions do not inflate posting-level demand percentages. Demand distributions are computed directly from normalized JobPosting records. Job titles, locations, and employers retain observed labels without merging distinct entities; title patterns, seniority, and work modes are classified conservatively from explicit cues.",
+  "sources": [
+    {
+      "job_id": "5994795629",
+      "title": "Senior Golang & Python Backend Engineer",
+      "company": "McAfee, Inc.",
+      "location": "Frisco, Collin County",
+      "redirect_url": "https://www.adzuna.com/details/5994795629?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5981247370",
+      "title": "Backend Engineer - Spark, Python, Scala",
+      "company": "SRI Tech",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5981247370?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5947678486",
+      "title": "Founding AI Engineer / Forward Deployed Engineer",
+      "company": "Rethink recruit",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5947678486?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5947066615",
+      "title": "Principal Software Engineer - Backend, Java/Python | Oracle Health",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5947066615?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5222494994",
+      "title": "AI Engineer",
+      "company": "Aim4Hire",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5222494994?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5813820550",
+      "title": "Software Engineer",
+      "company": "Mia Labs",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5813820550?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5855625562",
+      "title": "AI Architect - GTM Systems",
+      "company": "Samsara",
+      "location": "Bee Cave, Travis County",
+      "redirect_url": "https://www.adzuna.com/land/ad/5855625562?se=CjWTOB738RGtX7yeciEipw&utm_medium=api&utm_source=ce57b8c8&v=377C8A8C57004D5B6042CBC16E0729F09B8D25CA"
+    },
+    {
+      "job_id": "4816792017",
+      "title": "Python / Backend Developer",
+      "company": "Wahooly",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/4816792017?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "6001431987",
+      "title": "Java / Python Backend Developer",
+      "company": "Charles Schwab",
+      "location": "Tarrytown, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/6001431987?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5969148398",
+      "title": "Senior AI Engineer",
+      "company": "UPLERS INC",
+      "location": "Bee Cave, Travis County",
+      "redirect_url": "https://www.adzuna.com/land/ad/5969148398?se=_J7SOB738RGuN8JhOJDfow&utm_medium=api&utm_source=ce57b8c8&v=37AD8277C326EAB9EF7D462CFD595D1A1C6D04F6"
+    },
+    {
+      "job_id": "5989981267",
+      "title": "Sr. AI/ML Engineer (Ex- Apple)",
+      "company": "Aivanta Tech Inc",
+      "location": "Bee Cave, Travis County",
+      "redirect_url": "https://www.adzuna.com/land/ad/5989981267?se=_J7SOB738RGuN8JhOJDfow&utm_medium=api&utm_source=ce57b8c8&v=9422994EA481E4B1A775424310594FFC62F9563D"
+    },
+    {
+      "job_id": "5948923955",
+      "title": "Senior Full Stack Python Engineer",
+      "company": "Vynyl",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5948923955?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5739623758",
+      "title": "Senior Product Engineer",
+      "company": "Mia Labs",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5739623758?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "6000584463",
+      "title": "Lead Python DevOps Engineer",
+      "company": "Tek Ninjas",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/6000584463?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5948145904",
+      "title": "Senior Software Engineer, Data Engineering Platform",
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5948145904?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5964887967",
+      "title": "Senior Full Stack Developer (React, TypeScript & Python/FastAPI)",
+      "company": "Conquest Consulting",
+      "location": "Bee Cave, Travis County",
+      "redirect_url": "https://www.adzuna.com/land/ad/5964887967?se=_J7SOB738RGuN8JhOJDfow&utm_medium=api&utm_source=ce57b8c8&v=DF58C9C02973E1CE2911A43643094FF9ED88021F"
+    },
+    {
+      "job_id": "5967594690",
+      "title": "Founding Engineer",
+      "company": "Voxology AI",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5967594690?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5951503292",
+      "title": "Full Stack Developer",
+      "company": "NextCode Group",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5951503292?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5989718421",
+      "title": "Full‑Stack Software Developer (FC-50024371)",
+      "company": "Cirrus Logic",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5989718421?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5913966153",
+      "title": "AI Machine Learning Engineering Staff",
+      "company": "Lockheed Martin",
+      "location": "Tarrytown, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5913966153?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5999906419",
+      "title": "Staff Software Engineer, Data Platform",
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5999906419?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5922319189",
+      "title": "Senior Software Engineer - Data Platform",
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5922319189?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5938006585",
+      "title": "Senior Software Engineering Manager",
+      "company": "Zilker Partners",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5938006585?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5888862454",
+      "title": "Software Engineer (Full-Stack, AI-Native)",
+      "company": "Wolfia",
+      "location": "Austin, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5888862454?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5881125295",
+      "title": "Software Internship Roles - HP Solutions (HPS)",
+      "company": "HP Inc.",
+      "location": "Tarrytown, Travis County",
+      "redirect_url": "https://www.adzuna.com/details/5881125295?utm_medium=api&utm_source=ce57b8c8"
+    }
+  ],
+  "unsupported_or_unavailable_metrics": [],
+  "generation_mode": "deterministic_fallback",
+  "warnings": [
+    "Some postings include numeric salaries without an explicit API salary_currency tag; currency was not fabricated and is grouped under UNSPECIFIED.",
+    "OpenAI report narrative synthesis failed (OpenAIRateLimitError); used deterministic fallback report generator."
+  ],
+  "markdown_content": "# Talent Market Intelligence Report: Python Backend Engineer\n\n- **Report ID:** `sample-ambig-engineer-tx`\n- **Generated At:** 2026-12-13 17:54 UTC\n- **Narrative Mode:** `deterministic_fallback`\n- **Sample Size:** 28 deduplicated posting(s)\n\n## 1. Executive Summary\nObserved sample: 28 deduplicated job posting(s) were analyzed for 'Python Backend Engineer' across Austin, TX, Austin (overall confidence: high, core-field coverage: 100.0%). Salary disclosure stands at 100.0% (28 of 28 posting(s)). The highest-frequency observed skill is Python (10 posting(s), 35.7%).\n\n## 2. Research Scope and Search Criteria\n- **Primary Role:** Python Backend Engineer\n- **Alternative Titles:** Python Backend Developer, Python Server-Side Engineer\n- **Locations:** Austin, TX, Austin\n- **Adzuna Country:** `US`\n- **Seniority Preference:** Unspecified\n- **Work Mode Preference:** Unspecified\n- **Currency Preference:** Unspecified\n- **Search Status:** `success`\n- **Search Rationale:** Target primary title 'Python Backend Engineer' across location scope Austin, TX, Austin. Include 2 adjacent title variant(s) to reduce false negatives.\n\n## 3. Job Market Demand\nAcross 28 retrieved posting(s), the most frequent observed title is 'Senior Software Engineering Manager' (2 posting(s), 7.1%). Leading observed location: Austin, Travis County (16 posting(s), 57.1%). Leading named employer in this sample: Coinbase (3 posting(s)).\n\n## 4. Top Hiring Employers\n| Employer | Postings | Share |\n| --- | ---: | ---: |\n| Coinbase | 3 | 10.7% |\n| Mia Labs | 2 | 7.1% |\n| Aim4Hire | 1 | 3.6% |\n| Aivanta Tech Inc | 1 | 3.6% |\n| BigCommerce | 1 | 3.6% |\n| Charles Schwab | 1 | 3.6% |\n| Cirrus Logic | 1 | 3.6% |\n| Conquest Consulting | 1 | 3.6% |\n| Hello Patient | 1 | 3.6% |\n| HP Inc. | 1 | 3.6% |\n| Lockheed Martin | 1 | 3.6% |\n| McAfee, Inc. | 1 | 3.6% |\n| NextCode Group | 1 | 3.6% |\n| Oracle | 1 | 3.6% |\n| Rethink recruit | 1 | 3.6% |\n\n## 5. Location-Wise Demand\n| Location | Postings | Share |\n| --- | ---: | ---: |\n| Austin, Travis County | 16 | 57.1% |\n| Tarrytown, Travis County | 7 | 25.0% |\n| Bee Cave, Travis County | 4 | 14.3% |\n| Frisco, Collin County | 1 | 3.6% |\n\n## 6. Salary Benchmarks\n### Currency Group: `UNSPECIFIED (US)` (28 posting(s))\n- **Confirmed Salaries (6):** Min 118,788.00 | Max 300,000.00 | Avg 185,911.67 | Median 178,750.00\n- **Predicted Salaries (22, estimated):** Min 76,695.23 | Max 238,202.08 | Avg 140,287.76 | Median 134,592.79\n- *Note:* Separated 6 confirmed posting(s) from 22 predicted posting(s).\n\n## 7. Salary Disclosure Rate\n- **Disclosure Rate:** 100.0% (28 of 28 posting(s))\n- **Confirmed Salary Postings:** 6\n- **Predicted Salary Postings:** 22\n\n## 8. In-Demand Technical Skills\n| Rank | Skill | Category | Postings | Demand % |\n| ---: | --- | --- | ---: | ---: |\n| 1 | Python | programming_languages | 10 | 35.7% |\n| 2 | AWS | cloud_platforms | 3 | 10.7% |\n| 3 | Java | programming_languages | 3 | 10.7% |\n| 4 | Machine Learning | ai_and_data | 3 | 10.7% |\n| 5 | RAG | ai_and_data | 3 | 10.7% |\n| 6 | Generative AI / LLM | ai_and_data | 2 | 7.1% |\n| 7 | Microservices | other_technical | 2 | 7.1% |\n| 8 | REST API | frameworks_and_libraries | 2 | 7.1% |\n| 9 | Agile / Scrum | other_technical | 1 | 3.6% |\n| 10 | Apache Kafka | ai_and_data | 1 | 3.6% |\n| 11 | Apache Spark | ai_and_data | 1 | 3.6% |\n| 12 | Distributed Systems | other_technical | 1 | 3.6% |\n| 13 | FastAPI | frameworks_and_libraries | 1 | 3.6% |\n| 14 | Golang | programming_languages | 1 | 3.6% |\n| 15 | Google Cloud | cloud_platforms | 1 | 3.6% |\n| 16 | Kubernetes | devops_tools | 1 | 3.6% |\n| 17 | LangGraph | frameworks_and_libraries | 1 | 3.6% |\n| 18 | Oracle | databases | 1 | 3.6% |\n| 19 | React | frameworks_and_libraries | 1 | 3.6% |\n| 20 | Scala | programming_languages | 1 | 3.6% |\n\n## 9. Seniority and Work-Mode Insights\nObserved seniority cues: Not specified: 8 (28.6%), Senior: 8 (28.6%), Lead / Manager: 6 (21.4%), Staff / Principal: 4 (14.3%). Observed work-mode cues: Not specified: 20 (71.4%), Hybrid: 4 (14.3%), On-site: 3 (10.7%), Remote: 1 (3.6%). Entries marked 'Not specified' indicate the posting text omitted explicit seniority or work-mode labels.\n\n## 10. Key Findings\n- Sample reliability: 28 deduplicated posting(s) analyzed (confidence: high).\n- Salary disclosure rate: 100.0% (6 confirmed, 22 predicted).\n- Top technical skills observed: Python (35.7%), AWS (10.7%), Java (10.7%).\n- Named employers observed across 15 distinct company entries (0 posting(s) omitted company names).\n\n## 11. Data Limitations\n- Some postings include numeric salaries without an explicit API salary_currency tag; currency was not fabricated and is grouped under UNSPECIFIED.\n- Adzuna snippets represent a bounded snapshot of indexed postings and may omit full job descriptions or unpublished compensation bands.\n\n## 12. Research Methodology\nWorkflow combined structured intake/clarification, bounded Adzuna Jobs API retrieval (3 query set(s)), deterministic deduplication, and reproducible salary/skill/demand analysis. Salaries are grouped strictly by currency and prediction status (confirmed vs predicted vs unspecified). Midpoints ((salary_min + salary_max) / 2) are used for average and median calculations; incomplete single-bound records use the available bound and are counted separately. Predicted salaries are never merged into confirmed benchmarks. Skills are extracted deterministically from job titles and descriptions using normalized alias patterns across seven technical categories. Each skill is counted at most once per posting so repeated mentions do not inflate posting-level demand percentages. Demand distributions are computed directly from normalized JobPosting records. Job titles, locations, and employers retain observed labels without merging distinct entities; title patterns, seniority, and work modes are classified conservatively from explicit cues.\n\n## 13. Source Information\n- [Senior Golang & Python Backend Engineer](https://www.adzuna.com/details/5994795629?utm_medium=api&utm_source=ce57b8c8) — McAfee, Inc. (Frisco, Collin County)\n- [Backend Engineer - Spark, Python, Scala](https://www.adzuna.com/details/5981247370?utm_medium=api&utm_source=ce57b8c8) — SRI Tech (Austin, Travis County)\n- [Founding AI Engineer / Forward Deployed Engineer](https://www.adzuna.com/details/5947678486?utm_medium=api&utm_source=ce57b8c8) — Rethink recruit (Austin, Travis County)\n- [Principal Software Engineer - Backend, Java/Python | Oracle Health](https://www.adzuna.com/details/5947066615?utm_medium=api&utm_source=ce57b8c8) — Oracle (Tarrytown, Travis County)\n- [AI Engineer](https://www.adzuna.com/details/5222494994?utm_medium=api&utm_source=ce57b8c8) — Aim4Hire (Austin, Travis County)\n- [Software Engineer](https://www.adzuna.com/details/5813820550?utm_medium=api&utm_source=ce57b8c8) — Mia Labs (Austin, Travis County)\n- [AI Architect - GTM Systems](https://www.adzuna.com/land/ad/5855625562?se=CjWTOB738RGtX7yeciEipw&utm_medium=api&utm_source=ce57b8c8&v=377C8A8C57004D5B6042CBC16E0729F09B8D25CA) — Samsara (Bee Cave, Travis County)\n- [Python / Backend Developer](https://www.adzuna.com/details/4816792017?utm_medium=api&utm_source=ce57b8c8) — Wahooly (Austin, Travis County)\n- [Java / Python Backend Developer](https://www.adzuna.com/details/6001431987?utm_medium=api&utm_source=ce57b8c8) — Charles Schwab (Tarrytown, Travis County)\n- [Senior AI Engineer](https://www.adzuna.com/land/ad/5969148398?se=_J7SOB738RGuN8JhOJDfow&utm_medium=api&utm_source=ce57b8c8&v=37AD8277C326EAB9EF7D462CFD595D1A1C6D04F6) — UPLERS INC (Bee Cave, Travis County)\n- [Sr. AI/ML Engineer (Ex- Apple)](https://www.adzuna.com/land/ad/5989981267?se=_J7SOB738RGuN8JhOJDfow&utm_medium=api&utm_source=ce57b8c8&v=9422994EA481E4B1A775424310594FFC62F9563D) — Aivanta Tech Inc (Bee Cave, Travis County)\n- [Senior Full Stack Python Engineer](https://www.adzuna.com/details/5948923955?utm_medium=api&utm_source=ce57b8c8) — Vynyl (Austin, Travis County)\n- [Senior Product Engineer](https://www.adzuna.com/details/5739623758?utm_medium=api&utm_source=ce57b8c8) — Mia Labs (Austin, Travis County)\n- [Lead Python DevOps Engineer](https://www.adzuna.com/details/6000584463?utm_medium=api&utm_source=ce57b8c8) — Tek Ninjas (Austin, Travis County)\n- [Senior Software Engineer, Data Engineering Platform](https://www.adzuna.com/details/5948145904?utm_medium=api&utm_source=ce57b8c8) — Coinbase (Tarrytown, Travis County)\n- [Senior Full Stack Developer (React, TypeScript & Python/FastAPI)](https://www.adzuna.com/land/ad/5964887967?se=_J7SOB738RGuN8JhOJDfow&utm_medium=api&utm_source=ce57b8c8&v=DF58C9C02973E1CE2911A43643094FF9ED88021F) — Conquest Consulting (Bee Cave, Travis County)\n- [Founding Engineer](https://www.adzuna.com/details/5967594690?utm_medium=api&utm_source=ce57b8c8) — Voxology AI (Austin, Travis County)\n- [Full Stack Developer](https://www.adzuna.com/details/5951503292?utm_medium=api&utm_source=ce57b8c8) — NextCode Group (Austin, Travis County)\n- [Full‑Stack Software Developer (FC-50024371)](https://www.adzuna.com/details/5989718421?utm_medium=api&utm_source=ce57b8c8) — Cirrus Logic (Austin, Travis County)\n- [AI Machine Learning Engineering Staff](https://www.adzuna.com/details/5913966153?utm_medium=api&utm_source=ce57b8c8) — Lockheed Martin (Tarrytown, Travis County)\n- [Staff Software Engineer, Data Platform](https://www.adzuna.com/details/5999906419?utm_medium=api&utm_source=ce57b8c8) — Coinbase (Tarrytown, Travis County)\n- [Senior Software Engineer - Data Platform](https://www.adzuna.com/details/5922319189?utm_medium=api&utm_source=ce57b8c8) — Coinbase (Tarrytown, Travis County)\n- [Senior Software Engineering Manager](https://www.adzuna.com/details/5938006585?utm_medium=api&utm_source=ce57b8c8) — Zilker Partners (Austin, Travis County)\n- [Software Engineer (Full-Stack, AI-Native)](https://www.adzuna.com/details/5888862454?utm_medium=api&utm_source=ce57b8c8) — Wolfia (Austin, Travis County)\n- [Software Internship Roles - HP Solutions (HPS)](https://www.adzuna.com/details/5881125295?utm_medium=api&utm_source=ce57b8c8) — HP Inc. (Tarrytown, Travis County)\n",
+  "markdown_path": null,
+  "json_path": null
+}

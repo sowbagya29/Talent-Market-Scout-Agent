@@ -116,7 +116,7 @@ def test_skill_extraction_normalizes_aliases_and_deduplicates_per_posting() -> N
         JobPosting(
             job_id="2",
             title="Python Data Engineer",
-            description="Python, SQL, Docker, and AWS experience required.",
+            description="Python, SQL, Docker, and AWS experience; manage requirements.txt.",
         ),
     ]
 
@@ -125,6 +125,7 @@ def test_skill_extraction_normalizes_aliases_and_deduplicates_per_posting() -> N
     assert skills.total_postings == 2
     assert skills.postings_with_extracted_skills == 2
     by_name = {item.skill: item for item in skills.top_skills}
+    assert "TypeScript" not in by_name
     assert by_name["Python"].posting_count == 2
     assert by_name["Python"].demand_pct == 100.0
     assert by_name["PostgreSQL"].posting_count == 1

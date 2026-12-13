@@ -334,7 +334,6 @@ def plan_search(state: AgentState) -> dict[str, Any]:
     """Node 4: Construct a structured SearchPlan ready for future Adzuna queries."""
     request = state.get("request") or state["original_request"]
     notes = list(state.get("run_notes", []))
-    warnings = list(state.get("warnings", []))
 
     alt_titles = _build_alternative_titles(request.job_title)
     locations = _extract_locations(request.location)
@@ -356,7 +355,9 @@ def plan_search(state: AgentState) -> dict[str, Any]:
         rationale_parts.append(
             "Apply stated preferences (" + ", ".join(p for p in prefs if p) + ")."
         )
-    if warnings:
+    if not state.get("is_request_clear", True) and state.get("clarification_round", 0) >= state.get(
+        "max_clarification_rounds", 2
+    ):
         rationale_parts.append(
             "Note: plan finalized with explicit ambiguity warnings after clarification cap."
         )

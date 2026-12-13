@@ -1,0 +1,499 @@
+{
+  "report_id": "sample-clear-data-analyst-blr",
+  "created_at": "2026-12-13T17:54:12.292027Z",
+  "executive_summary": "Observed sample: 98 deduplicated job posting(s) were analyzed for 'Data Analyst' across Bangalore (overall confidence: high, core-field coverage: 81.4%). Salary disclosure stands at 25.5% (25 of 98 posting(s)). The highest-frequency observed skill is SQL (12 posting(s), 12.2%).",
+  "research_scope": {
+    "primary_job_title": "Data Analyst",
+    "alternative_job_titles": [
+      "Business Intelligence Analyst",
+      "Product Data Analyst"
+    ],
+    "locations": [
+      "Bangalore"
+    ],
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "country": "in",
+    "search_keywords": [
+      "Data",
+      "Analyst"
+    ],
+    "search_rationale": "Target primary title 'Data Analyst' across location scope Bangalore. Include 2 adjacent title variant(s) to reduce false negatives.",
+    "search_status": "success",
+    "sample_size": 98
+  },
+  "job_market_demand": "Across 98 retrieved posting(s), the most frequent observed title is 'Data Analyst' (39 posting(s), 39.8%). Leading observed location: Bangalore, Karnataka (96 posting(s), 98.0%). Leading named employer in this sample: Amazon (9 posting(s)).",
+  "top_hiring_employers": [
+    {
+      "label": "Amazon",
+      "count": 9,
+      "percentage": 9.2
+    },
+    {
+      "label": "Allegis Global Solutions",
+      "count": 5,
+      "percentage": 5.1
+    },
+    {
+      "label": "ADCI - Karnataka",
+      "count": 3,
+      "percentage": 3.1
+    },
+    {
+      "label": "MiQ",
+      "count": 3,
+      "percentage": 3.1
+    },
+    {
+      "label": "Multi Recruit",
+      "count": 3,
+      "percentage": 3.1
+    },
+    {
+      "label": "TE Connectivity",
+      "count": 3,
+      "percentage": 3.1
+    },
+    {
+      "label": "Amagi Media Labs",
+      "count": 2,
+      "percentage": 2.0
+    },
+    {
+      "label": "ASSPL - Karnataka",
+      "count": 2,
+      "percentage": 2.0
+    },
+    {
+      "label": "BitClass",
+      "count": 2,
+      "percentage": 2.0
+    },
+    {
+      "label": "Cisco",
+      "count": 2,
+      "percentage": 2.0
+    },
+    {
+      "label": "GE Vernova",
+      "count": 2,
+      "percentage": 2.0
+    },
+    {
+      "label": "Joinfleek",
+      "count": 2,
+      "percentage": 2.0
+    },
+    {
+      "label": "Nutanix",
+      "count": 2,
+      "percentage": 2.0
+    },
+    {
+      "label": "Target",
+      "count": 2,
+      "percentage": 2.0
+    },
+    {
+      "label": "Wissen Technology",
+      "count": 2,
+      "percentage": 2.0
+    }
+  ],
+  "location_wise_demand": [
+    {
+      "label": "Bangalore, Karnataka",
+      "count": 96,
+      "percentage": 98.0
+    },
+    {
+      "label": "Indiranagar, Bangalore",
+      "count": 1,
+      "percentage": 1.0
+    },
+    {
+      "label": "Kenchanahalli, Bangalore",
+      "count": 1,
+      "percentage": 1.0
+    }
+  ],
+  "salary_benchmarks": {
+    "total_postings": 98,
+    "postings_with_salary": 25,
+    "postings_without_salary": 73,
+    "salary_disclosure_rate_pct": 25.5,
+    "confirmed_salary_postings": 25,
+    "predicted_salary_postings": 0,
+    "unspecified_salary_flag_postings": 0,
+    "incomplete_range_postings": 0,
+    "currencies_detected": [
+      "UNSPECIFIED (IN)"
+    ],
+    "by_currency": [
+      {
+        "currency": "UNSPECIFIED (IN)",
+        "posting_count": 25,
+        "confirmed_count": 25,
+        "predicted_count": 0,
+        "unspecified_status_count": 0,
+        "confirmed_stats": {
+          "sample_size": 25,
+          "min_salary": 0.0,
+          "max_salary": 5000000.0,
+          "average_salary": 1306200.0,
+          "median_salary": 1000000.0,
+          "incomplete_range_count": 0,
+          "distribution_buckets": [
+            {
+              "range_label": "250,000 - 1,187,500",
+              "min_bound": 250000.0,
+              "max_bound": 1187500.0,
+              "posting_count": 13
+            },
+            {
+              "range_label": "1,187,500 - 2,125,000",
+              "min_bound": 1187500.0,
+              "max_bound": 2125000.0,
+              "posting_count": 8
+            },
+            {
+              "range_label": "2,125,000 - 3,062,500",
+              "min_bound": 2125000.0,
+              "max_bound": 3062500.0,
+              "posting_count": 2
+            },
+            {
+              "range_label": "3,062,500 - 4,000,000",
+              "min_bound": 3062500.0,
+              "max_bound": 4000000.0,
+              "posting_count": 2
+            }
+          ]
+        },
+        "predicted_stats": null,
+        "unspecified_status_stats": null,
+        "notes": []
+      }
+    ],
+    "methodology": "Salaries are grouped strictly by currency and prediction status (confirmed vs predicted vs unspecified). Midpoints ((salary_min + salary_max) / 2) are used for average and median calculations; incomplete single-bound records use the available bound and are counted separately. Predicted salaries are never merged into confirmed benchmarks.",
+    "warnings": [
+      "Some postings include numeric salaries without an explicit API salary_currency tag; currency was not fabricated and is grouped under UNSPECIFIED."
+    ],
+    "confidence_indicator": "high"
+  },
+  "salary_disclosure_rate_pct": 25.5,
+  "in_demand_skills": [
+    {
+      "skill": "SQL",
+      "category": "programming_languages",
+      "posting_count": 12,
+      "demand_pct": 12.2,
+      "rank": 1
+    },
+    {
+      "skill": "Python",
+      "category": "programming_languages",
+      "posting_count": 8,
+      "demand_pct": 8.2,
+      "rank": 2
+    },
+    {
+      "skill": "Power BI",
+      "category": "ai_and_data",
+      "posting_count": 5,
+      "demand_pct": 5.1,
+      "rank": 3
+    },
+    {
+      "skill": "ETL",
+      "category": "ai_and_data",
+      "posting_count": 4,
+      "demand_pct": 4.1,
+      "rank": 4
+    },
+    {
+      "skill": "Machine Learning",
+      "category": "ai_and_data",
+      "posting_count": 4,
+      "demand_pct": 4.1,
+      "rank": 5
+    },
+    {
+      "skill": "Data Warehousing",
+      "category": "ai_and_data",
+      "posting_count": 3,
+      "demand_pct": 3.1,
+      "rank": 6
+    },
+    {
+      "skill": "Generative AI / LLM",
+      "category": "ai_and_data",
+      "posting_count": 3,
+      "demand_pct": 3.1,
+      "rank": 7
+    },
+    {
+      "skill": "Apache Spark",
+      "category": "ai_and_data",
+      "posting_count": 2,
+      "demand_pct": 2.0,
+      "rank": 8
+    },
+    {
+      "skill": "AWS",
+      "category": "cloud_platforms",
+      "posting_count": 1,
+      "demand_pct": 1.0,
+      "rank": 9
+    },
+    {
+      "skill": "BigQuery",
+      "category": "databases",
+      "posting_count": 1,
+      "demand_pct": 1.0,
+      "rank": 10
+    },
+    {
+      "skill": "Microsoft Azure",
+      "category": "cloud_platforms",
+      "posting_count": 1,
+      "demand_pct": 1.0,
+      "rank": 11
+    },
+    {
+      "skill": "NumPy",
+      "category": "frameworks_and_libraries",
+      "posting_count": 1,
+      "demand_pct": 1.0,
+      "rank": 12
+    },
+    {
+      "skill": "Pandas",
+      "category": "frameworks_and_libraries",
+      "posting_count": 1,
+      "demand_pct": 1.0,
+      "rank": 13
+    },
+    {
+      "skill": "PostgreSQL",
+      "category": "databases",
+      "posting_count": 1,
+      "demand_pct": 1.0,
+      "rank": 14
+    },
+    {
+      "skill": "SQL Server",
+      "category": "databases",
+      "posting_count": 1,
+      "demand_pct": 1.0,
+      "rank": 15
+    },
+    {
+      "skill": "Tableau",
+      "category": "ai_and_data",
+      "posting_count": 1,
+      "demand_pct": 1.0,
+      "rank": 16
+    }
+  ],
+  "seniority_and_work_mode_insights": "Observed seniority cues: Not specified: 54 (55.1%), Senior: 23 (23.5%), Lead / Manager: 9 (9.2%), Mid-Level: 8 (8.2%). Observed work-mode cues: Not specified: 88 (89.8%), Hybrid: 5 (5.1%), On-site: 3 (3.1%), Remote: 2 (2.0%). Entries marked 'Not specified' indicate the posting text omitted explicit seniority or work-mode labels.",
+  "key_findings": [
+    "Sample reliability: 98 deduplicated posting(s) analyzed (confidence: high).",
+    "Salary disclosure rate: 25.5% (25 confirmed, 0 predicted).",
+    "Top technical skills observed: SQL (12.2%), Python (8.2%), Power BI (5.1%).",
+    "Named employers observed across 15 distinct company entries (0 posting(s) omitted company names)."
+  ],
+  "data_limitations": [
+    "Salary omitted on 73 of 98 posting(s).",
+    "Some postings include numeric salaries without an explicit API salary_currency tag; currency was not fabricated and is grouped under UNSPECIFIED.",
+    "Adzuna snippets represent a bounded snapshot of indexed postings and may omit full job descriptions or unpublished compensation bands."
+  ],
+  "research_methodology": "Workflow combined structured intake/clarification, bounded Adzuna Jobs API retrieval (3 query set(s)), deterministic deduplication, and reproducible salary/skill/demand analysis. Salaries are grouped strictly by currency and prediction status (confirmed vs predicted vs unspecified). Midpoints ((salary_min + salary_max) / 2) are used for average and median calculations; incomplete single-bound records use the available bound and are counted separately. Predicted salaries are never merged into confirmed benchmarks. Skills are extracted deterministically from job titles and descriptions using normalized alias patterns across seven technical categories. Each skill is counted at most once per posting so repeated mentions do not inflate posting-level demand percentages. Demand distributions are computed directly from normalized JobPosting records. Job titles, locations, and employers retain observed labels without merging distinct entities; title patterns, seniority, and work modes are classified conservatively from explicit cues.",
+  "sources": [
+    {
+      "job_id": "5955041425",
+      "title": "Data Analyst",
+      "company": "Rentomojo",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5955041425?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5918133861",
+      "title": "Data Analyst",
+      "company": "GreedyGame",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5918133861?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5983734064",
+      "title": "Data Analyst",
+      "company": "Smiths Detection",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5969568911",
+      "title": "Data Analyst",
+      "company": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5146507084",
+      "title": "Data Analyst",
+      "company": "Amicus Therapeutics",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5146507084?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5744868780",
+      "title": "Data Analyst",
+      "company": "Amicus India",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5744868780?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "1712428599",
+      "title": "Data Analyst",
+      "company": "Namaste Credit",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/1712428599?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5989783492",
+      "title": "Data Analyst",
+      "company": "India’s first online school",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "2853927974",
+      "title": "Data Analyst",
+      "company": "Multi Recruit",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/2853927974?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5987239980",
+      "title": "Data Analyst",
+      "company": "ascendion",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "4715697356",
+      "title": "Data analyst",
+      "company": "Sadup Softech",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/4715697356?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "2403881225",
+      "title": "Data Analyst",
+      "company": "Multi Recruit",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/2403881225?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "2539490267",
+      "title": "Data Analyst",
+      "company": "Graphene Services Pte Ltd",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/2539490267?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5681009000",
+      "title": "Data Analyst",
+      "company": "Wissen Technology",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5681009000?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5706462425",
+      "title": "Data Analyst",
+      "company": "Cytiva Life Science",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5706462425?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "4344578568",
+      "title": "Data Analyst",
+      "company": "Jobdost",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/4344578568?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5852342307",
+      "title": "Data Analyst",
+      "company": "Straatix Partners",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5852342307?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5972370915",
+      "title": "Data Analyst",
+      "company": "Gururo",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5762286343",
+      "title": "Data Analyst",
+      "company": "Wissen Technology",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5762286343?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "1762829126",
+      "title": "Data Analyst",
+      "company": "Awign",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/1762829126?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5889572874",
+      "title": "Data Analyst",
+      "company": "Joinfleek",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5889572874?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "2572832371",
+      "title": "Data Analyst",
+      "company": "BitClass",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/2572832371?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "2635526340",
+      "title": "Data Analyst",
+      "company": "Amazon",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/2635526340?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5879561813",
+      "title": "Data Analyst",
+      "company": "Nineleaps",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5879561813?utm_medium=api&utm_source=ce57b8c8"
+    },
+    {
+      "job_id": "5522126592",
+      "title": "Data Analyst",
+      "company": "Technogen",
+      "location": "Bangalore, Karnataka",
+      "redirect_url": "https://www.adzuna.in/details/5522126592?utm_medium=api&utm_source=ce57b8c8"
+    }
+  ],
+  "unsupported_or_unavailable_metrics": [],
+  "generation_mode": "deterministic_fallback",
+  "warnings": [
+    "Some postings include numeric salaries without an explicit API salary_currency tag; currency was not fabricated and is grouped under UNSPECIFIED.",
+    "OpenAI report narrative synthesis failed (OpenAIRateLimitError); used deterministic fallback report generator."
+  ],
+  "markdown_content": "# Talent Market Intelligence Report: Data Analyst\n\n- **Report ID:** `sample-clear-data-analyst-blr`\n- **Generated At:** 2026-12-13 17:54 UTC\n- **Narrative Mode:** `deterministic_fallback`\n- **Sample Size:** 98 deduplicated posting(s)\n\n## 1. Executive Summary\nObserved sample: 98 deduplicated job posting(s) were analyzed for 'Data Analyst' across Bangalore (overall confidence: high, core-field coverage: 81.4%). Salary disclosure stands at 25.5% (25 of 98 posting(s)). The highest-frequency observed skill is SQL (12 posting(s), 12.2%).\n\n## 2. Research Scope and Search Criteria\n- **Primary Role:** Data Analyst\n- **Alternative Titles:** Business Intelligence Analyst, Product Data Analyst\n- **Locations:** Bangalore\n- **Adzuna Country:** `IN`\n- **Seniority Preference:** Unspecified\n- **Work Mode Preference:** Unspecified\n- **Currency Preference:** Unspecified\n- **Search Status:** `success`\n- **Search Rationale:** Target primary title 'Data Analyst' across location scope Bangalore. Include 2 adjacent title variant(s) to reduce false negatives.\n\n## 3. Job Market Demand\nAcross 98 retrieved posting(s), the most frequent observed title is 'Data Analyst' (39 posting(s), 39.8%). Leading observed location: Bangalore, Karnataka (96 posting(s), 98.0%). Leading named employer in this sample: Amazon (9 posting(s)).\n\n## 4. Top Hiring Employers\n| Employer | Postings | Share |\n| --- | ---: | ---: |\n| Amazon | 9 | 9.2% |\n| Allegis Global Solutions | 5 | 5.1% |\n| ADCI - Karnataka | 3 | 3.1% |\n| MiQ | 3 | 3.1% |\n| Multi Recruit | 3 | 3.1% |\n| TE Connectivity | 3 | 3.1% |\n| Amagi Media Labs | 2 | 2.0% |\n| ASSPL - Karnataka | 2 | 2.0% |\n| BitClass | 2 | 2.0% |\n| Cisco | 2 | 2.0% |\n| GE Vernova | 2 | 2.0% |\n| Joinfleek | 2 | 2.0% |\n| Nutanix | 2 | 2.0% |\n| Target | 2 | 2.0% |\n| Wissen Technology | 2 | 2.0% |\n\n## 5. Location-Wise Demand\n| Location | Postings | Share |\n| --- | ---: | ---: |\n| Bangalore, Karnataka | 96 | 98.0% |\n| Indiranagar, Bangalore | 1 | 1.0% |\n| Kenchanahalli, Bangalore | 1 | 1.0% |\n\n## 6. Salary Benchmarks\n### Currency Group: `UNSPECIFIED (IN)` (25 posting(s))\n- **Confirmed Salaries (25):** Min 0.00 | Max 5,000,000.00 | Avg 1,306,200.00 | Median 1,000,000.00\n\n## 7. Salary Disclosure Rate\n- **Disclosure Rate:** 25.5% (25 of 98 posting(s))\n- **Confirmed Salary Postings:** 25\n- **Predicted Salary Postings:** 0\n\n## 8. In-Demand Technical Skills\n| Rank | Skill | Category | Postings | Demand % |\n| ---: | --- | --- | ---: | ---: |\n| 1 | SQL | programming_languages | 12 | 12.2% |\n| 2 | Python | programming_languages | 8 | 8.2% |\n| 3 | Power BI | ai_and_data | 5 | 5.1% |\n| 4 | ETL | ai_and_data | 4 | 4.1% |\n| 5 | Machine Learning | ai_and_data | 4 | 4.1% |\n| 6 | Data Warehousing | ai_and_data | 3 | 3.1% |\n| 7 | Generative AI / LLM | ai_and_data | 3 | 3.1% |\n| 8 | Apache Spark | ai_and_data | 2 | 2.0% |\n| 9 | AWS | cloud_platforms | 1 | 1.0% |\n| 10 | BigQuery | databases | 1 | 1.0% |\n| 11 | Microsoft Azure | cloud_platforms | 1 | 1.0% |\n| 12 | NumPy | frameworks_and_libraries | 1 | 1.0% |\n| 13 | Pandas | frameworks_and_libraries | 1 | 1.0% |\n| 14 | PostgreSQL | databases | 1 | 1.0% |\n| 15 | SQL Server | databases | 1 | 1.0% |\n| 16 | Tableau | ai_and_data | 1 | 1.0% |\n\n## 9. Seniority and Work-Mode Insights\nObserved seniority cues: Not specified: 54 (55.1%), Senior: 23 (23.5%), Lead / Manager: 9 (9.2%), Mid-Level: 8 (8.2%). Observed work-mode cues: Not specified: 88 (89.8%), Hybrid: 5 (5.1%), On-site: 3 (3.1%), Remote: 2 (2.0%). Entries marked 'Not specified' indicate the posting text omitted explicit seniority or work-mode labels.\n\n## 10. Key Findings\n- Sample reliability: 98 deduplicated posting(s) analyzed (confidence: high).\n- Salary disclosure rate: 25.5% (25 confirmed, 0 predicted).\n- Top technical skills observed: SQL (12.2%), Python (8.2%), Power BI (5.1%).\n- Named employers observed across 15 distinct company entries (0 posting(s) omitted company names).\n\n## 11. Data Limitations\n- Salary omitted on 73 of 98 posting(s).\n- Some postings include numeric salaries without an explicit API salary_currency tag; currency was not fabricated and is grouped under UNSPECIFIED.\n- Adzuna snippets represent a bounded snapshot of indexed postings and may omit full job descriptions or unpublished compensation bands.\n\n## 12. Research Methodology\nWorkflow combined structured intake/clarification, bounded Adzuna Jobs API retrieval (3 query set(s)), deterministic deduplication, and reproducible salary/skill/demand analysis. Salaries are grouped strictly by currency and prediction status (confirmed vs predicted vs unspecified). Midpoints ((salary_min + salary_max) / 2) are used for average and median calculations; incomplete single-bound records use the available bound and are counted separately. Predicted salaries are never merged into confirmed benchmarks. Skills are extracted deterministically from job titles and descriptions using normalized alias patterns across seven technical categories. Each skill is counted at most once per posting so repeated mentions do not inflate posting-level demand percentages. Demand distributions are computed directly from normalized JobPosting records. Job titles, locations, and employers retain observed labels without merging distinct entities; title patterns, seniority, and work modes are classified conservatively from explicit cues.\n\n## 13. Source Information\n- [Data Analyst](https://www.adzuna.in/details/5955041425?utm_medium=api&utm_source=ce57b8c8) — Rentomojo (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5918133861?utm_medium=api&utm_source=ce57b8c8) — GreedyGame (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=ce57b8c8) — Smiths Detection (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=ce57b8c8) — Eurofins GSC IT DC (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5146507084?utm_medium=api&utm_source=ce57b8c8) — Amicus Therapeutics (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5744868780?utm_medium=api&utm_source=ce57b8c8) — Amicus India (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/1712428599?utm_medium=api&utm_source=ce57b8c8) — Namaste Credit (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=ce57b8c8) — India’s first online school (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/2853927974?utm_medium=api&utm_source=ce57b8c8) — Multi Recruit (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=ce57b8c8) — ascendion (Bangalore, Karnataka)\n- [Data analyst](https://www.adzuna.in/details/4715697356?utm_medium=api&utm_source=ce57b8c8) — Sadup Softech (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/2403881225?utm_medium=api&utm_source=ce57b8c8) — Multi Recruit (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/2539490267?utm_medium=api&utm_source=ce57b8c8) — Graphene Services Pte Ltd (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5681009000?utm_medium=api&utm_source=ce57b8c8) — Wissen Technology (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5706462425?utm_medium=api&utm_source=ce57b8c8) — Cytiva Life Science (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/4344578568?utm_medium=api&utm_source=ce57b8c8) — Jobdost (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5852342307?utm_medium=api&utm_source=ce57b8c8) — Straatix Partners (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=ce57b8c8) — Gururo (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5762286343?utm_medium=api&utm_source=ce57b8c8) — Wissen Technology (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/1762829126?utm_medium=api&utm_source=ce57b8c8) — Awign (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5889572874?utm_medium=api&utm_source=ce57b8c8) — Joinfleek (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/2572832371?utm_medium=api&utm_source=ce57b8c8) — BitClass (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/2635526340?utm_medium=api&utm_source=ce57b8c8) — Amazon (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5879561813?utm_medium=api&utm_source=ce57b8c8) — Nineleaps (Bangalore, Karnataka)\n- [Data Analyst](https://www.adzuna.in/details/5522126592?utm_medium=api&utm_source=ce57b8c8) — Technogen (Bangalore, Karnataka)\n",
+  "markdown_path": null,
+  "json_path": null
+}

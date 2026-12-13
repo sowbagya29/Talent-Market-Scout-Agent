@@ -49,7 +49,11 @@ _SKILL_RULES: tuple[_SkillRule, ...] = (
     _SkillRule("Python", "programming_languages", _word_pattern(r"python(?:\s*3)?")),
     _SkillRule("Java", "programming_languages", _word_pattern(r"java(?:\s*\d+)?")),
     _SkillRule("JavaScript", "programming_languages", _word_pattern(r"javascript|js")),
-    _SkillRule("TypeScript", "programming_languages", _word_pattern(r"typescript|ts")),
+    _SkillRule(
+        "TypeScript",
+        "programming_languages",
+        _word_pattern(r"typescript|js/ts|ts/js"),
+    ),
     _SkillRule("Golang", "programming_languages", _word_pattern(r"golang")),
     _SkillRule(
         "Golang",
