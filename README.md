@@ -285,20 +285,17 @@ Two completed assessment runs (executed against the live Adzuna Jobs API with de
 
 ## 17. Application Screenshots
 
-*(Screenshots to be added manually under `docs/screenshots/` before final submission.)*
-
 ### Dashboard Home
-![Dashboard Home](docs/screenshots/home.png)
+![Dashboard Home](docs/screenshots/Dashboard%20Home.png)
 
 ### Clarification Interrupt Flow
-![Clarification Interface](docs/screenshots/clarification.png)
+![Clarification Interface](docs/screenshots/Clarification%20Interrupt%20Flow.png)
 
 ### Market Intelligence Analytics
-![Market Intelligence](docs/screenshots/market-intelligence.png)
+![Market Intelligence](docs/screenshots/Market%20Intelligence%20Analytics.png)
 
 ### Generated Market Report
-![Final Report](docs/screenshots/final-report.png)
-
+![Final Report](docs/screenshots/Generated%20Market%20Report.png)
 ---
 
 ## 18. Known Limitations
